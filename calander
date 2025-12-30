@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Printable Calendar A4</title>
+    <style>
+        /* Print-specific setup to ensure A4 sizing */
+        @page {
+            size: A4 portrait;
+            margin: 5mm; /* Minimal margins to maximize printable area */
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #333;
+            background: white;
+            margin: 0;
+            padding: 20px; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Container to simulate A4 width on screen */
+        .page-container {
+            width: 100%;
+            max-width: 210mm;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin: 10px 0 20px 0;
+            font-size: 28pt; /* Much larger title */
+        }
+
+        /* Main Grid: 3 columns across, 4 rows down */
+        .calendar-year-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px 20px; /* Increased spacing between months */
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Responsive adjustment for screen viewing */
+        @media screen and (max-width: 768px) {
+            .calendar-year-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .month-container {
+            border: 1px solid #ddd;
+            padding: 8px; /* Increased padding */
+            break-inside: avoid; 
+            page-break-inside: avoid;
+            background: #fff;
+        }
+
+        .month-title {
+            text-align: center;
+            font-weight: bold;
+            margin: 0 0 8px 0;
+            text-transform: uppercase;
+            font-size: 12pt; /* Larger month headers */
+            color: #000;
+        }
+
+        /* 7-column grid for days of the week */
+        .month-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            text-align: center;
+            font-size: 9.5pt; /* Larger date numbers */
+        }
+
+        .day-label {
+            font-weight: bold;
+            font-size: 8.5pt;
+            padding-bottom: 4px;
+            color: #666;
+            border-bottom: 1px solid #eee;
+            margin-bottom: 2px;
+        }
+
+        .sunday-color {
+            color: #d9534f; /* Red for Sundays */
+            font-weight: bold;
+        }
+
+        .day-cell {
+            padding: 3px 0;
+            border-radius: 2px;
+        }
+
+        /* Standard day padding */
+        .month-grid div:not(.day-label):not(.empty-cell) {
+             padding: 3px 0; /* Taller day rows */
+        }
+
+        /* Hiding empty cells before start of month */
+        .empty-cell {
+            visibility: hidden;
+        }
+
+        /* Goals Section Styles */
+        .goals-container {
+            margin-top: 25px; /* More separation */
+            border: 1px solid #ddd;
+            padding: 15px 20px;
+            break-inside: avoid;
+            page-break-inside: avoid;
+            background: #fff;
+        }
+
+        .goals-title {
+            text-align: left;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 12pt;
+            color: #444;
+            margin-bottom: 12px;
+        }
+
+        .goals-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 50px;
+            row-gap: 15px;
+        }
+
+        .goal-item {
+            display: flex;
+            align-items: end;
+        }
+
+        .goal-checkbox {
+            width: 14px;
+            height: 14px;
+            border: 1px solid #999;
+            margin-right: 12px;
+            margin-bottom: 4px;
+        }
+
+        .goal-line {
+            flex-grow: 1;
+            border-bottom: 1px solid #ccc;
+            height: 20px;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+            }
+            .page-container {
+                max-width: none;
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <h1>2026 Calendar</h1>
+
+        <div class="calendar-year-grid">
+
+            <div class="month-container">
+                <div class="month-title">January</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div>1</div><div>2</div><div>3</div>
+                    <div class="sunday-color">4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div>
+                    <div class="sunday-color">11</div><div>12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div>
+                    <div class="sunday-color">18</div><div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div>
+                    <div class="sunday-color">25</div><div>26</div><div>27</div><div>28</div><div>29</div><div>30</div><div>31</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">February</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="sunday-color">1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div>
+                    <div class="sunday-color">8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div>
+                    <div class="sunday-color">15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div><div>21</div>
+                    <div class="sunday-color">22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div><div>28</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">March</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="sunday-color">1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div>
+                    <div class="sunday-color">8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div>
+                    <div class="sunday-color">15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div><div>21</div>
+                    <div class="sunday-color">22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div><div>28</div>
+                    <div class="sunday-color">29</div><div>30</div><div>31</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">April</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div>1</div><div>2</div><div>3</div><div>4</div>
+                    <div class="sunday-color">5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div>
+                    <div class="sunday-color">12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div><div>18</div>
+                    <div class="sunday-color">19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div>
+                    <div class="sunday-color">26</div><div>27</div><div>28</div><div>29</div><div>30</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">May</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div>1</div><div>2</div>
+                    <div class="sunday-color">3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div>
+                    <div class="sunday-color">10</div><div>11</div><div>12</div><div>13</div><div>14</div><div>15</div><div>16</div>
+                    <div class="sunday-color">17</div><div>18</div><div>19</div><div>20</div><div>21</div><div>22</div><div>23</div>
+                    <div class="sunday-color">24</div><div>25</div><div>26</div><div>27</div><div>28</div><div>29</div><div>30</div>
+                    <div class="sunday-color">31</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">June</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="empty-cell"></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div>
+                    <div class="sunday-color">7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div>
+                    <div class="sunday-color">14</div><div>15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div>
+                    <div class="sunday-color">21</div><div>22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div>
+                    <div class="sunday-color">28</div><div>29</div><div>30</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">July</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div>1</div><div>2</div><div>3</div><div>4</div>
+                    <div class="sunday-color">5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div>
+                    <div class="sunday-color">12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div><div>18</div>
+                    <div class="sunday-color">19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div>
+                    <div class="sunday-color">26</div><div>27</div><div>28</div><div>29</div><div>30</div><div>31</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">August</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div>1</div>
+                    <div class="sunday-color">2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div>
+                    <div class="sunday-color">9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div><div>15</div>
+                    <div class="sunday-color">16</div><div>17</div><div>18</div><div>19</div><div>20</div><div>21</div><div>22</div>
+                    <div class="sunday-color">23</div><div>24</div><div>25</div><div>26</div><div>27</div><div>28</div><div>29</div>
+                    <div class="sunday-color">30</div><div>31</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">September</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="empty-cell"></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div>
+                    <div class="sunday-color">7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div>
+                    <div class="sunday-color">14</div><div>15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div>
+                    <div class="sunday-color">21</div><div>22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div>
+                    <div class="sunday-color">28</div><div>29</div><div>30</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">October</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div class="empty-cell"></div><div>1</div><div>2</div><div>3</div>
+                    <div class="sunday-color">4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div>
+                    <div class="sunday-color">11</div><div>12</div><div>13</div><div>14</div><div>15</div><div>16</div><div>17</div>
+                    <div class="sunday-color">18</div><div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div>
+                    <div class="sunday-color">25</div><div>26</div><div>27</div><div>28</div><div>29</div><div>30</div><div>31</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">November</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="sunday-color">1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div>
+                    <div class="sunday-color">8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div><div>14</div>
+                    <div class="sunday-color">15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div><div>21</div>
+                    <div class="sunday-color">22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div><div>28</div>
+                    <div class="sunday-color">29</div><div>30</div>
+                </div>
+            </div>
+
+            <div class="month-container">
+                <div class="month-title">December</div>
+                <div class="month-grid">
+                    <div class="day-label sunday-color">S</div><div class="day-label">M</div><div class="day-label">T</div><div class="day-label">W</div><div class="day-label">T</div><div class="day-label">F</div><div class="day-label">S</div>
+                    <div class="empty-cell"></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div>
+                    <div class="sunday-color">7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div><div>13</div>
+                    <div class="sunday-color">14</div><div>15</div><div>16</div><div>17</div><div>18</div><div>19</div><div>20</div>
+                    <div class="sunday-color">21</div><div>22</div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div>
+                    <div class="sunday-color">28</div><div>29</div><div>30</div><div>31</div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Goals Section -->
+        <div class="goals-container">
+            <div class="goals-title">Goals for this Year</div>
+            <div class="goals-list">
+                <div class="goal-item"><div class="goal-checkbox"></div><div class="goal-line"></div></div>
+                <div class="goal-item"><div class="goal-checkbox"></div><div class="goal-line"></div></div>
+                <div class="goal-item"><div class="goal-checkbox"></div><div class="goal-line"></div></div>
+                <div class="goal-item"><div class="goal-checkbox"></div><div class="goal-line"></div></div>
+                <div class="goal-item"><div class="goal-checkbox"></div><div class="goal-line"></div></div>
+                <div class="goal-item"><div class="goal-checkbox"></div><div class="goal-line"></div></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
